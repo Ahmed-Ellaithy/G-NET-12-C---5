@@ -93,6 +93,47 @@
             //double classAverage = totalSum / (3 * 4);
             //Console.WriteLine("Overall Class Average = " + classAverage);
             #endregion
+
+            #region Question 3
+            //int attempts = 0;
+            //bool isValid = false;
+            //do
+            //{
+            //    Console.Write("Enter password: ");
+            //    string password = Console.ReadLine();
+            //    bool hasUpper = false;
+            //    bool hasDigit = false;
+            //    bool hasSpace = false;
+            //    if (password.Length < 8)
+            //        Console.WriteLine("Must be at least 8 characters");
+            //    foreach (char c in password)
+            //    {
+            //        if (char.IsUpper(c))
+            //            hasUpper = true;
+            //        if (char.IsDigit(c))
+            //            hasDigit = true;
+            //        if (c == ' ')
+            //            hasSpace = true;
+            //    }
+            //    if (!hasUpper)
+            //        Console.WriteLine("Must contain at least one uppercase letter");
+            //    if (!hasDigit)
+            //        Console.WriteLine("Must contain at least one digit");
+            //    if (hasSpace)
+            //        Console.WriteLine("Must NOT contain spaces");
+            //    if (password.Length >= 8 && hasUpper && hasDigit && !hasSpace)
+            //    {
+            //        isValid = true;
+            //        Console.WriteLine("Password accepted");
+            //        break;
+            //    }
+            //    attempts++;
+            //} while (attempts < 5);
+            //if (!isValid)
+            //{
+            //    Console.WriteLine("Account locked");
+            //}
+            #endregion
         }
     }
 }
