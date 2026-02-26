@@ -69,6 +69,30 @@
             //        Console.Write(" , ");
             //}
             #endregion
+
+
+            #region Question 2
+            //int[,] grades = new int[3, 4];
+            //double totalSum = 0;
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    Console.WriteLine("Enter grades for Student " + (i + 1));
+            //    int studentSum = 0;
+            //    for (int j = 0; j < 4; j++)
+            //    {
+            //        Console.Write("Subject " + (j + 1) + ": ");
+            //        grades[i, j] = int.Parse(Console.ReadLine());
+
+            //        studentSum += grades[i, j];
+            //        totalSum += grades[i, j];
+            //    }
+            //    double studentAverage = (double)studentSum / 4;
+            //    Console.WriteLine("Student " + (i + 1) + " Average = " + studentAverage);
+            //    Console.WriteLine();
+            //}
+            //double classAverage = totalSum / (3 * 4);
+            //Console.WriteLine("Overall Class Average = " + classAverage);
+            #endregion
         }
     }
 }
