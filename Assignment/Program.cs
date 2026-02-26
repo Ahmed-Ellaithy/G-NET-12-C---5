@@ -30,6 +30,45 @@
             //}
 
             #endregion
+
+
+
+
+            //Part 2: Arrays
+            #region Question 1
+            //Console.Write("Enter array size: ");
+            //int size = int.Parse(Console.ReadLine());
+            //int[] arr = new int[size];
+            //int sum = 0;
+            //int max, min;
+            //for (int i = 0; i < size; i++)
+            //{
+            //    Console.Write("Enter element [" + (i) + "]: ");
+            //    arr[i] = int.Parse(Console.ReadLine());
+            //}
+            //max = arr[0];
+            //min = arr[0];
+            //for (int i = 0; i < size; i++)
+            //{
+            //    sum += arr[i];
+            //    if (arr[i] > max)
+            //        max = arr[i];
+            //    if (arr[i] < min)
+            //        min = arr[i];
+            //}
+            //double average = (double)sum / size;
+            //Console.WriteLine("Sum = " + sum);
+            //Console.WriteLine("Average = " + average);
+            //Console.WriteLine("Max = " + max);
+            //Console.WriteLine("Min = " + min);
+            //Console.Write("Reverse = ");
+            //for (int i = size - 1; i >= 0; i--)
+            //{
+            //    Console.Write(arr[i]);
+            //    if (i != 0)
+            //        Console.Write(" , ");
+            //}
+            #endregion
         }
     }
 }
